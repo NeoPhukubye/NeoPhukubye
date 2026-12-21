@@ -2,33 +2,26 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-<title>Neo Phukubye ✨ Software Engineer & AI Builder</title>
-<meta name="description" content="Neo Phukubye — Software Engineer building multi-agent AI systems, scalable backends, and production-ready applications from Midrand, South Africa.">
-<meta name="theme-color" content="#1a0018">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neo Phukubye — Full-Stack & AI Systems Engineer</title>
+<meta name="description" content="Neo Phukubye — Full-Stack & AI Systems Engineer. C#/.NET · Python (FastAPI) · React · Azure · PostgreSQL. Building resilient backend APIs, full-stack web applications, and multi-agent AI systems.">
+<meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg:        #0d0010;
-    --bg-raised: #160019;
-    --bg-card:   #1c0022;
-    --line:      #3a0045;
-    --line-soft: #2a0033;
-    --text:      #f5e6ff;
-    --text-dim:  #b890d0;
-    --text-muted:#7a5590;
-    --pink:      #FF0080;
-    --pink-hot:  #FF1493;
-    --pink-soft: #FF69B4;
-    --pink-pale: #FFB6D9;
-    --pink-glow: rgba(255,0,128,0.15);
-    --pink-glow2:rgba(255,20,147,0.08);
-    --lavender:  #c084fc;
-    --mono: 'DM Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
-    --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    --radius: 12px;
-    --radius-sm: 8px;
+    --bg: #0a0a0a;
+    --bg-raised: #111111;
+    --bg-card: #161616;
+    --line: #262626;
+    --text: #f5f5f5;
+    --text-dim: #a8a8a8;
+    --text-muted: #737373;
+    --accent: #0078d4;
+    --accent-hover: #1987d4;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --radius: 10px;
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
@@ -36,245 +29,119 @@
     background: var(--bg);
     color: var(--text);
     font-family: var(--sans);
-    line-height: 1.65;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
   }
   a { color: inherit; text-decoration: none; }
-  :focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
-
-  /* ── Scrollbar ── */
-  ::-webkit-scrollbar { width: 6px; }
-  ::-webkit-scrollbar-track { background: var(--bg); }
-  ::-webkit-scrollbar-thumb { background: var(--line); border-radius: 99px; }
-  ::-webkit-scrollbar-thumb:hover { background: var(--pink); }
-
-  /* ── Layout ── */
-  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-
-  /* ── NAV ── */
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
   header {
     position: sticky; top: 0; z-index: 100;
-    background: rgba(13,0,16,0.85);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid var(--line-soft);
+    background: rgba(10,10,10,0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
   }
   nav {
     display: flex; align-items: center; justify-content: space-between;
-    padding: 16px 24px; max-width: 1100px; margin: 0 auto; gap: 20px;
+    padding: 16px 24px; max-width: 1000px; margin: 0 auto; gap: 20px;
   }
   .logo {
-    font-family: var(--mono); font-weight: 500; font-size: 15px;
-    color: var(--text); letter-spacing: 0.04em;
+    font-family: var(--mono); font-weight: 600; font-size: 15px;
+    color: var(--text); letter-spacing: 0.03em;
     display: flex; align-items: center; gap: 8px;
   }
-  .logo-dot { color: var(--pink); font-size: 22px; line-height: 1; }
-  .navlinks {
-    display: flex; gap: 24px; font-size: 14px; font-weight: 500;
-  }
+  .navlinks { display: flex; gap: 24px; font-size: 14px; font-weight: 500; }
   .navlinks a { color: var(--text-dim); transition: color .2s; }
-  .navlinks a:hover { color: var(--pink-soft); }
+  .navlinks a:hover { color: var(--accent); }
   .nav-cta {
     font-size: 13px; font-weight: 600;
-    background: linear-gradient(135deg, var(--pink), var(--pink-hot));
-    color: #fff; padding: 8px 18px; border-radius: 99px;
+    background: var(--accent); color: #fff;
+    padding: 8px 18px; border-radius: 99px;
     transition: .2s; white-space: nowrap;
-    box-shadow: 0 0 20px var(--pink-glow);
   }
-  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 0 32px rgba(255,0,128,0.35); }
-  @media (max-width: 640px) {
-    .navlinks { display: none; }
-  }
+  .nav-cta:hover { background: var(--accent-hover); }
+  @media (max-width: 640px) { .navlinks { display: none; } }
 
-  /* ── HERO ── */
   .hero {
-    position: relative; overflow: hidden;
-    padding: 110px 24px 90px;
-    border-bottom: 1px solid var(--line-soft);
-  }
-  /* soft radial glows */
-  .hero::before {
-    content: '';
-    position: absolute; top: -120px; left: 50%;
-    transform: translateX(-50%);
-    width: 700px; height: 600px;
-    background: radial-gradient(ellipse, rgba(255,0,128,0.18) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .hero::after {
-    content: '';
-    position: absolute; bottom: -80px; right: -100px;
-    width: 400px; height: 400px;
-    background: radial-gradient(ellipse, rgba(192,132,252,0.12) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  #petal-canvas {
-    position: absolute; inset: 0; width: 100%; height: 100%;
-    pointer-events: none; opacity: 0.55;
-  }
-  .hero-inner {
-    position: relative; max-width: 780px;
-    margin: 0 auto; text-align: center;
+    padding: 100px 24px 80px;
+    border-bottom: 1px solid var(--line);
+    text-align: center;
   }
   .hero-badge {
     display: inline-flex; align-items: center; gap: 8px;
     font-family: var(--mono); font-size: 12px; font-weight: 500;
-    color: var(--pink-soft); background: rgba(255,105,180,0.1);
-    border: 1px solid rgba(255,105,180,0.25);
-    padding: 6px 16px; border-radius: 99px; margin-bottom: 28px;
-    letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--accent); background: rgba(0,120,212,0.1);
+    border: 1px solid rgba(0,120,212,0.2);
+    padding: 6px 16px; border-radius: 99px;
+    letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 24px;
   }
-  .hero-badge::before { content: '✦'; color: var(--pink); }
   h1 {
-    font-size: clamp(36px, 6vw, 64px);
-    font-weight: 700; line-height: 1.08;
-    letter-spacing: -0.03em; margin-bottom: 24px;
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 700; line-height: 1.1;
+    letter-spacing: -0.02em; margin-bottom: 16px;
   }
-  .h1-name {
-    background: linear-gradient(135deg, #fff 20%, var(--pink-soft) 60%, var(--pink) 100%);
-    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    background-clip: text;
+  .role-line {
+    color: var(--text-dim); font-size: 18px;
+    max-width: 620px; margin: 0 auto 24px; font-weight: 500;
   }
   .hero p.sub {
-    color: var(--text-dim); font-size: 18px;
-    max-width: 580px; margin: 0 auto 40px;
-    font-weight: 400;
+    color: var(--text-dim); font-size: 16px;
+    max-width: 640px; margin: 0 auto 40px;
   }
   .hero-ctas {
-    display: flex; gap: 14px; justify-content: center;
-    flex-wrap: wrap; margin-bottom: 56px;
+    display: flex; gap: 12px; justify-content: center;
+    flex-wrap: wrap;
   }
   .btn {
     font-weight: 600; font-size: 15px;
-    padding: 13px 28px; border-radius: 99px;
+    padding: 12px 26px; border-radius: 99px;
     transition: .2s; display: inline-block;
   }
   .btn-primary {
-    background: linear-gradient(135deg, var(--pink), var(--pink-hot));
-    color: #fff;
-    box-shadow: 0 4px 24px rgba(255,0,128,0.3);
+    background: var(--accent); color: #fff;
   }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(255,0,128,0.45); }
+  .btn-primary:hover { background: var(--accent-hover); }
   .btn-secondary {
     border: 1px solid var(--line);
     color: var(--text-dim);
     background: rgba(255,255,255,0.03);
   }
-  .btn-secondary:hover { border-color: var(--pink-soft); color: var(--pink-soft); }
-  .hero-stats {
-    display: flex; gap: 0; justify-content: center;
-    flex-wrap: wrap; border: 1px solid var(--line);
-    border-radius: var(--radius); overflow: hidden;
-    max-width: 540px; margin: 0 auto;
-    background: var(--bg-raised);
-  }
-  .stat {
-    flex: 1; min-width: 120px; padding: 18px 20px;
-    text-align: center; border-right: 1px solid var(--line);
-    font-family: var(--mono);
-  }
-  .stat:last-child { border-right: none; }
-  .stat b { display: block; color: var(--pink); font-size: 24px; font-weight: 700; }
-  .stat span { color: var(--text-muted); font-size: 11px; letter-spacing: 0.05em; }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
 
-  /* ── SECTIONS ── */
-  section { padding: 90px 24px; }
-  .section-header { margin-bottom: 52px; }
+  section { padding: 80px 24px; }
+  .section-header { margin-bottom: 48px; }
   .kicker {
     font-family: var(--mono); font-size: 11px; font-weight: 500;
-    letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--pink); margin-bottom: 12px;
-    display: flex; align-items: center; gap: 10px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 10px;
+    display: flex; align-items: center; gap: 8px;
   }
-  .kicker::before { content: ''; display: block; width: 24px; height: 1px; background: var(--pink); }
+  .kicker::before { content: ''; display: block; width: 20px; height: 1px; background: var(--accent); }
   h2 {
-    font-size: clamp(26px, 3.5vw, 36px);
-    font-weight: 700; letter-spacing: -0.02em;
-    line-height: 1.2;
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 700; letter-spacing: -0.01em;
+    line-height: 1.25;
   }
-  .h2-accent { color: var(--pink-soft); }
 
-  /* ── ABOUT ── */
-  .about-grid {
-    display: grid; grid-template-columns: 1fr 340px; gap: 60px; align-items: start;
-  }
-  @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 40px; } }
-  .about-body p { color: var(--text-dim); margin-bottom: 18px; font-size: 16px; }
-  .about-body strong { color: var(--text); font-weight: 600; }
-  .about-email {
-    margin-top: 32px; padding: 20px 22px;
-    border: 1px solid var(--line);
-    border-left: 3px solid var(--pink);
-    border-radius: var(--radius-sm);
-    background: var(--bg-raised);
-    display: flex; align-items: center;
-    justify-content: space-between; flex-wrap: wrap; gap: 12px;
-  }
-  .about-email p { margin: 0; color: var(--text-dim); font-size: 14px; }
-  .about-email a {
-    color: var(--pink); font-family: var(--mono);
-    font-size: 13px; font-weight: 500;
-    transition: .2s;
-  }
-  .about-email a:hover { color: var(--pink-soft); }
-  .info-card {
-    background: var(--bg-raised);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 28px;
-  }
-  .info-card h3 {
-    font-size: 14px; font-weight: 600;
-    color: var(--pink-soft); margin-bottom: 18px;
-    font-family: var(--mono); letter-spacing: 0.04em;
-    text-transform: uppercase;
-  }
-  .info-row {
-    display: flex; align-items: flex-start;
-    gap: 12px; margin-bottom: 14px;
-    font-size: 14px; color: var(--text-dim);
-  }
-  .info-row:last-child { margin-bottom: 0; }
-  .info-icon { font-size: 16px; margin-top: 1px; flex-shrink: 0; }
-  .focus-list { list-style: none; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line-soft); }
-  .focus-list li {
-    padding: 8px 0; font-size: 14px; color: var(--text-dim);
-    display: flex; align-items: center; gap: 10px;
-  }
-  .focus-list li::before { content: '✦'; color: var(--pink); font-size: 10px; flex-shrink: 0; }
-
-  /* ── PROJECTS ── */
+  /* Projects */
   .projects-section { background: var(--bg); }
   .category-label {
-    display: inline-flex; align-items: center; gap: 8px;
     font-family: var(--mono); font-size: 12px; font-weight: 500;
     color: var(--text-muted); letter-spacing: 0.08em;
-    text-transform: uppercase; margin-bottom: 20px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--line-soft);
-    width: 100%;
+    text-transform: uppercase; margin-bottom: 24px;
+    border-bottom: 1px solid var(--line); padding-bottom: 10px;
   }
-  .category-label span { color: var(--pink-soft); }
   .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 48px; }
   @media (max-width: 860px) { .cards { grid-template-columns: 1fr; } }
   .card {
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    padding: 28px;
+    padding: 24px;
     background: var(--bg-card);
-    display: flex; flex-direction: column; gap: 14px;
-    transition: border-color .25s, transform .25s, box-shadow .25s;
-    position: relative; overflow: hidden;
+    display: flex; flex-direction: column; gap: 12px;
+    transition: border-color .2s, transform .2s;
   }
-  .card::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0; height: 2px;
-    background: linear-gradient(90deg, var(--pink), var(--pink-hot), transparent);
-    opacity: 0; transition: opacity .25s;
-  }
-  .card:hover { border-color: rgba(255,0,128,0.4); transform: translateY(-3px); box-shadow: 0 12px 40px rgba(255,0,128,0.1); }
-  .card:hover::before { opacity: 1; }
+  .card:hover { border-color: rgba(0,120,212,0.35); transform: translateY(-2px); }
   .tags { display: flex; gap: 8px; flex-wrap: wrap; }
   .tag {
     font-family: var(--mono); font-size: 10px; font-weight: 500;
@@ -282,34 +149,30 @@
     border: 1px solid var(--line); color: var(--text-muted);
     letter-spacing: 0.04em;
   }
-  .tag.pink { border-color: rgba(255,0,128,0.35); color: var(--pink-soft); background: rgba(255,0,128,0.07); }
-  .tag.lavender { border-color: rgba(192,132,252,0.35); color: var(--lavender); background: rgba(192,132,252,0.07); }
-  .tag.hackathon { border-color: rgba(255,180,0,0.35); color: #fbbf24; background: rgba(255,180,0,0.07); }
-  .tag.game { border-color: rgba(52,211,153,0.35); color: #34d399; background: rgba(52,211,153,0.07); }
-  .card h3 { font-size: 18px; font-weight: 700; color: var(--text); line-height: 1.2; }
+  .card h3 { font-size: 17px; font-weight: 700; color: var(--text); line-height: 1.25; margin-bottom: 2px; }
   .card .claim {
     font-family: var(--mono); font-size: 12px;
-    color: var(--pink-soft); font-weight: 500;
-    letter-spacing: 0.02em;
+    color: var(--accent); font-weight: 500;
+    margin-bottom: 8px;
   }
   .card p { color: var(--text-dim); font-size: 14px; flex-grow: 1; line-height: 1.6; }
   .card-footer {
     display: flex; align-items: center;
     justify-content: space-between;
-    border-top: 1px solid var(--line-soft);
-    padding-top: 14px; gap: 10px; flex-wrap: wrap;
+    border-top: 1px solid var(--line);
+    padding-top: 12px; gap: 10px; flex-wrap: wrap;
   }
   .card .tech { font-family: var(--mono); font-size: 11px; color: var(--text-muted); }
   .card .gh {
     font-family: var(--mono); font-size: 12px; font-weight: 500;
-    color: var(--pink); transition: color .2s;
+    color: var(--accent); transition: color .2s;
     white-space: nowrap;
   }
-  .card .gh:hover { color: var(--pink-soft); }
+  .card .gh:hover { color: var(--accent-hover); }
 
-  /* ── SKILLS ── */
+  /* Stack */
   .skills-section { background: var(--bg-raised); }
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
   .skill-group {
     background: var(--bg-card); border: 1px solid var(--line);
     border-radius: var(--radius); padding: 22px;
@@ -317,7 +180,7 @@
   .skill-group h3 {
     font-family: var(--mono); font-size: 11px;
     text-transform: uppercase; letter-spacing: 0.1em;
-    color: var(--pink-soft); margin-bottom: 14px;
+    color: var(--accent); margin-bottom: 14px;
   }
   .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip {
@@ -327,898 +190,216 @@
     background: var(--bg-raised);
     transition: .15s;
   }
-  .chip:hover { border-color: var(--pink-soft); color: var(--pink-pale); }
+  .chip:hover { border-color: var(--accent); color: var(--text); }
 
-  /* ── CONTACT ── */
-  .contact-section { border-top: 1px solid var(--line-soft); }
+  /* Contact */
+  .contact-section { border-top: 1px solid var(--line); }
   .contact-box {
-    text-align: center; padding: 80px 40px;
+    text-align: center; padding: 70px 40px;
     border: 1px solid var(--line);
-    border-radius: 20px;
+    border-radius: 16px;
     background: var(--bg-raised);
-    position: relative; overflow: hidden;
   }
-  .contact-box::before {
-    content: '';
-    position: absolute; top: -60px; left: 50%;
-    transform: translateX(-50%);
-    width: 500px; height: 300px;
-    background: radial-gradient(ellipse, rgba(255,0,128,0.12) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .contact-box > * { position: relative; }
-  .contact-box h2 { margin-bottom: 16px; }
-  .contact-box p { color: var(--text-dim); max-width: 460px; margin: 0 auto 36px; font-size: 16px; }
+  .contact-box h2 { margin-bottom: 12px; }
+  .contact-box p { color: var(--text-dim); max-width: 520px; margin: 0 auto 32px; font-size: 16px; }
   .email-cta {
     display: inline-block;
     font-weight: 700; font-size: 16px;
-    background: linear-gradient(135deg, var(--pink), var(--pink-hot));
-    color: #fff; padding: 16px 36px; border-radius: 99px;
-    box-shadow: 0 4px 28px rgba(255,0,128,0.35);
+    background: var(--accent);
+    color: #fff; padding: 14px 32px; border-radius: 99px;
+    box-shadow: 0 0 24px rgba(0,120,212,0.25);
     transition: .2s;
   }
-  .email-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 40px rgba(255,0,128,0.5); }
+  .email-cta:hover { background: var(--accent-hover); }
+  .location {
+    margin-top: 20px; color: var(--text-muted);
+    font-family: var(--mono); font-size: 13px;
+  }
   .social-links {
     margin-top: 30px; display: flex;
-    gap: 20px; justify-content: center;
+    gap: 16px; justify-content: center;
     flex-wrap: wrap;
   }
   .social-link {
     font-family: var(--mono); font-size: 13px;
-    color: var(--text-muted); padding: 8px 16px;
+    color: var(--text-muted); padding: 8px 14px;
     border: 1px solid var(--line); border-radius: 99px;
     transition: .2s;
   }
-  .social-link:hover { border-color: var(--pink-soft); color: var(--pink-soft); }
+  .social-link:hover { border-color: var(--accent); color: var(--accent); }
 
-  /* ── FOOTER ── */
   footer {
-    padding: 28px 24px; text-align: center;
+    padding: 24px; text-align: center;
     color: var(--text-muted); font-family: var(--mono);
-    font-size: 12px; border-top: 1px solid var(--line-soft);
+    font-size: 12px; border-top: 1px solid var(--line);
   }
-  footer a { color: var(--pink-soft); }
-
-  /* ── DIVIDER ── */
-  .divider {
-    height: 1px;
-    background: linear-gradient(90deg, transparent, var(--pink), transparent);
-    opacity: 0.3; margin: 0;
-  }
-
-  /* ── LIVE DEMO BADGE ── */
-  .live-badge {
-    display: inline-flex; align-items: center; gap: 5px;
-    font-family: var(--mono); font-size: 10px;
-    color: #34d399; background: rgba(52,211,153,0.1);
-    border: 1px solid rgba(52,211,153,0.3);
-    padding: 2px 8px; border-radius: 99px;
-  }
-  .live-badge::before {
-    content: ''; width: 6px; height: 6px;
-    border-radius: 50%; background: #34d399;
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.4; }
-  }
-
-  /* ── LIVE GITHUB STREAK ── */
-  .streak-section { background: var(--bg-raised); }
-  .streak-box {
-    display: flex; justify-content: center;
-    padding: 20px;
-    background: var(--bg-card);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    overflow: auto;
-  }
-  .streak-svg { width: 100%; max-width: 760px; height: auto; display: block; border-radius: var(--radius-sm); }
-  .streak-note {
-    text-align: center; margin-top: 14px;
-    font-family: var(--mono); font-size: 11px; color: var(--text-muted);
-    letter-spacing: 0.04em;
-  }
-
-  /* ── BLOOM INTRO ── */
-  #bloom-overlay {
-    position: fixed; inset: 0; z-index: 99999;
-    background: var(--bg);
-    display: flex; align-items: center; justify-content: center;
-    transition: opacity 1.3s ease;
-  }
-  #bloom-overlay.fade { opacity: 0; pointer-events: none; }
-  #bloom-canvas { position: absolute; inset: 0; }
-  #bloom-hint {
-    position: absolute; bottom: 40px; left: 50%;
-    transform: translateX(-50%);
-    font-family: var(--mono); font-size: 11px;
-    color: var(--text-muted); letter-spacing: 0.3em;
-    opacity: 0; transition: opacity 0.8s;
-    pointer-events: none;
-  }
-  #bloom-text {
-    position: absolute; top: 56%; left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center; opacity: 0;
-    transition: opacity 0.8s ease; pointer-events: none;
-  }
-  #bloom-text .welcome-line {
-    font-family: var(--mono); font-size: 20px; font-weight: 500;
-    color: var(--pink-pale); letter-spacing: 0.5em;
-    text-shadow: 0 0 24px rgba(255,0,128,0.45);
-  }
-  #bloom-text .name-line {
-    font-family: var(--sans); font-size: 12px;
-    color: var(--text-muted); letter-spacing: 0.3em;
-    margin-top: 12px;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    #petal-canvas { display: none; }
-    .live-badge::before { animation: none; }
-    #bloom-overlay { display: none; }
-  }
+  footer a { color: var(--accent); }
 </style>
 </head>
 <body>
 
-<!-- ═══════════════ BLOOM INTRO ═══════════════ -->
-<div id="bloom-overlay">
-  <canvas id="bloom-canvas"></canvas>
-  <div id="bloom-text">
-    <div class="welcome-line">WELCOME 🌸</div>
-    <div class="name-line">NEO PHUKUBYE</div>
-  </div>
-  <div id="bloom-hint">click to open</div>
-</div>
-
-<!-- ═══════════════ NAV ═══════════════ -->
 <header>
   <nav>
-    <div class="logo">
-      <span class="logo-dot">✦</span>
-      NEO PHUKUBYE
-    </div>
+    <div class="logo">NEO PHUKUBYE</div>
     <div class="navlinks">
       <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
       <a href="#contact">Contact</a>
     </div>
     <a class="nav-cta" href="#contact">Let's Connect</a>
   </nav>
 </header>
 
-<!-- ═══════════════ HERO ═══════════════ -->
-<section class="hero">
-  <canvas id="petal-canvas"></canvas>
-  <div class="hero-inner">
-    <div class="hero-badge">Junior Software Developer @ Genghis Technology</div>
-    <h1>
-      Hi, I'm <span class="h1-name">Neo Phukubye</span> 🌸
-    </h1>
-    <p class="sub">
-      Building scalable FastAPI backends, intelligent multi-agent systems, and robust SOC security architectures.
-    </p>
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="#projects">View Projects →</a>
-      <a class="btn btn-secondary" href="#resume">Download Resume ↓</a>
-      <a class="btn btn-secondary" href="#contact">Contact Me ✉</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><b>3</b><span>FOCUS DOMAINS</span></div>
-      <div class="stat"><b>28</b><span>CYBEROPS MODULES IN PROGRESS</span></div>
-    </div>
+<section id="about" class="hero">
+  <div class="hero-badge">Full-Stack & AI Systems Engineer</div>
+  <h1>Neo Phukubye</h1>
+  <div class="role-line">C#/.NET · Python (FastAPI) · React · Azure · PostgreSQL</div>
+  <p class="sub">
+    Designing, building, and deploying resilient backend APIs, full-stack web applications, and multi-agent AI systems with a focus on clean architecture, deterministic validation, and security.
+  </p>
+  <div class="hero-ctas">
+    <a class="btn btn-primary" href="#projects">View Projects →</a>
+    <a class="btn btn-secondary" href="#contact">Contact Me →</a>
   </div>
 </section>
 
-<!-- ═══════════════ LIVE GITHUB STREAK ═══════════════ -->
-<section class="streak-section">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="kicker">GitHub Streak <span class="live-badge">LIVE</span></div>
-      <h2>Building every day ✦</h2>
-    </div>
-    <div class="streak-box">
-      <img id="streak-img" class="streak-svg" alt="GitHub contribution streak" />
-      <p class="streak-note">Updates automatically from GitHub every minute.</p>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ═══════════════ ABOUT ═══════════════ -->
-<section id="about">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="kicker">About Me</div>
-      <h2>Builder of <span class="h2-accent">intelligent systems</span> ✦</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-body">
-        <p>
-          I'm a software engineer based in Midrand, South Africa, focused on <strong>Backend AI &amp; Cybersecurity Engineering</strong> — building scalable FastAPI backends, intelligent multi-agent systems, and robust SOC security architectures.
-        </p>
-        <p>
-          My work spans <strong>multi-agent AI orchestration</strong>, <strong>network security operations</strong>, and <strong>DevOps automation</strong>. I've designed coordinated agent pipelines for real production work, build CI/CD infrastructure that ships reliable systems, and am currently working through the Cisco CyberOps Associate certification.
-        </p>
-        <p>
-          I'm currently a <strong>Junior Software Developer at Genghis Technology</strong> (since 9 November 2026), a <strong>former FlyRank AI Remote Backend AI Engineering Intern</strong>, a <strong>Cisco Networking Academy CyberOps Associate candidate</strong>, and a <strong>DataCamp Data Science &amp; AI Scholar</strong>. Open to collaborations and security/AI projects.
-        </p>
-        <div class="about-email">
-          <p>Evaluating backend AI or SOC security work for a role or project?</p>
-          <a href="mailto:neophukubye2001@gmail.com">neophukubye2001@gmail.com →</a>
-        </div>
-      </div>
-      <div class="info-card">
-        <h3>Quick Info</h3>
-        <div class="info-row">
-          <span class="info-icon">📍</span>
-          <span>Midrand, South Africa</span>
-        </div>
-        <div class="info-row">
-          <span class="info-icon">💼</span>
-          <span>Open to roles & collaborations</span>
-        </div>
-        <div class="info-row">
-          <span class="info-icon">🌐</span>
-          <span>English · Multilingual AI enthusiast</span>
-        </div>
-        <ul class="focus-list">
-          <li>Multi-Agent AI Architecture</li>
-          <li>Backend Engineering & APIs</li>
-          <li>Cloud-Native & DevOps</li>
-          <li>Hackathon competitor</li>
-          <li>Open Source contributor</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ EXPERIENCE & LEADERSHIP ═══════════════ -->
-<section id="experience">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="kicker">Experience &amp; Leadership</div>
-      <h2>Where I've <span class="h2-accent">been</span> ✦</h2>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">Full-time</span>
-          <span class="tag lavender">On-site/Hybrid</span>
-        </div>
-        <h3>Genghis Technology</h3>
-        <div class="claim">Junior Software Developer · Since 9 November 2026</div>
-        <p>Junior Software Developer at Genghis Technology, contributing to software development and engineering initiatives.</p>
-      </div>
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">Internship</span>
-          <span class="tag lavender">Completed</span>
-        </div>
-        <h3>FlyRank AI</h3>
-        <div class="claim">Remote Backend AI Engineering Intern (Completed)</div>
-        <p>Built intelligent backend systems and AI-powered applications in a remote engineering role, focusing on scalable backend architecture and AI integration.</p>
-      </div>
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">Scholarship</span>
-          <span class="tag lavender">Leadership</span>
-        </div>
-        <h3>Aspire Leaders Program</h3>
-        <div class="claim">Cohort 3 Scholar (2026)</div>
-        <p>Selected scholar in the Aspire Leaders Program Cohort 3, developing leadership and professional skills alongside technical expertise.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ═══════════════ PROJECTS ═══════════════ -->
 <section id="projects" class="projects-section">
   <div class="wrap">
     <div class="section-header">
-      <div class="kicker">Projects</div>
-<h2>Highlighted Projects. <span class="h2-accent">Real systems.</span> 🌸</h2>
+      <div class="kicker">Flagship Projects</div>
+      <h2>Systems I've Built</h2>
     </div>
 
-    <!-- ── Highlighted Projects ─ -->
     <div class="cards">
-
       <div class="card">
         <div class="tags">
-          <span class="tag pink">Multi-Agent</span>
-          <span class="tag hackathon">AMD Hackathon 2026 · Competing</span>
+          <span class="tag">Multi-Agent AI</span>
+          <span class="tag">FastAPI · React</span>
         </div>
-        <h3>ForgeMind AI 🤖</h3>
-        <div class="claim">A multi-agent AI software engineering assistant.</div>
-        <p>Engineered for the AMD Developer Hackathon 2026. Built with Python and FastAPI for automated code analysis and task resolution. Coordinates multiple specialized agents to handle distinct parts of the software development lifecycle — not a chatbot wrapped around a model, but a genuine multi-agent pipeline. Competition outcome pending.</p>
+        <h3>ForgeMind AI</h3>
+        <div class="claim">Multi-agent AI software engineering assistant</div>
+        <p>Autonomous agent pipeline for software engineering tasks, coordinated through FastAPI with a React frontend and GitHub Actions CI/CD.</p>
         <div class="card-footer">
-          <span class="tech">Python · FastAPI · Multi-Agent Systems · GitHub Actions</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/forgemind-ai" target="_blank" rel="noopener">GitHub Repo →</a>
-          <a class="gh" href="#">Live Demo →</a>
+          <span class="tech">Python · FastAPI · React · GitHub Actions</span>
+          <a class="gh" href="https://github.com/NeoPhukubye/forgemind-ai" target="_blank" rel="noopener">GitHub →</a>
         </div>
       </div>
 
       <div class="card">
         <div class="tags">
-          <span class="tag pink">Network Security</span>
-          <span class="tag lavender">Simulation</span>
+          <span class="tag">Geospatial</span>
+          <span class="tag">PostGIS · MapLibre</span>
         </div>
-        <h3>Cisco Packet Tracer &amp; Network Simulation Architectures 🌐</h3>
-        <div class="claim">Network topology design and security verification protocols.</div>
-        <p>Network topology design and security verification protocols implementing DHCP routing, wireless bridging, and end-to-end ICMP/DNS testing. Demonstrates hands-on experience with network infrastructure design, traffic analysis, and security validation using industry-standard simulation tooling.</p>
+        <h3>Kasi Compass</h3>
+        <div class="claim">Spatial train journey & tourism platform</div>
+        <p>Geospatial train journey and tourism platform with PostGIS-based spatial querying, MapLibre GL visualization, and Gemini API integration.</p>
         <div class="card-footer">
-          <span class="tech">Cisco Packet Tracer · Wireshark · Network Protocols · DHCP · ICMP/DNS</span>
-          <a class="gh" href="#">Live Demo →</a>
-        </div>
-      </div>
-
-<div class="card">
-        <div class="tags">
-          <span class="tag pink">Multi-Agent</span>
-          <span class="tag hackathon">Dubai AI Week · Finalist</span>
-        </div>
-        <h3>PulsePM AI 📊</h3>
-        <div class="claim">6 autonomous agents running your project health.</div>
-        <p>Six coordinating AI agents track project health in real time — surfacing risk before it becomes a blocker and generating executive-ready insights without manual reporting. Built to replace the status-update meeting entirely. Each agent owns a domain: monitoring, risk prediction, timeline analysis, team health, budgeting, and executive briefing.</p>
-        <div class="card-footer">
-          <span class="tech">JavaScript · Multi-Agent Orchestration · Analytics</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/PulsePM-AI" target="_blank" rel="noopener">GitHub →</a>
+          <span class="tech">FastAPI · PostgreSQL/PostGIS · MapLibre GL · Gemini API</span>
+          <a class="gh" href="https://github.com/NeoPhukubye/Kasi_Compass" target="_blank" rel="noopener">GitHub →</a>
         </div>
       </div>
 
       <div class="card">
         <div class="tags">
-          <span class="tag pink">AI Operating System</span>
-          <span class="tag lavender">OpenAI Build Week</span>
+          <span class="tag">FinTech AI</span>
+          <span class="tag">MTN Hackathon Winner</span>
         </div>
-        <h3>ForgeMind OS 🧠</h3>
-        <div class="claim">A multi-agent OS for the entire engineering lifecycle.</div>
-        <p>Not a single coding assistant — a coordinated system of agents handling distinct parts of the software engineering lifecycle, from code generation to workflow execution. The full-scale end of the range: where PulsePM is six agents on one job, ForgeMind OS is the operating layer underneath many. TypeScript-first, modular, and designed to extend. Built during OpenAI Build Week.</p>
+        <h3>MoMo SmartMoney AI</h3>
+        <div class="claim">Fintech AI assistant — USSD & sandbox API</div>
+        <p>Fintech AI assistant integrating USSD and sandbox APIs, powered by React, FastAPI, PostgreSQL, and Gemini 2.0 Flash. Winner: Most Innovative Person, MTN Group Fintech Hackathon 2026.</p>
         <div class="card-footer">
-          <span class="tech">TypeScript · Multi-Agent · Workflow Engine</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/Forgemind-OS" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">AI Interview Platform</span>
-          <span class="tag lavender">Live App</span>
-        </div>
-        <h3>VibeCoach AI Mentor 🎤</h3>
-        <div class="claim">Adaptive AI interview simulator with per-question scoring.</div>
-        <p>Paste a job title and description — VibeCoach generates a full role-specific mock interview: 8 verbal questions + 2 practical tasks, adaptive follow-ups, live webcam PIP, timed phases, and per-question AI scoring with coaching notes. Supports 18 languages. Sessions are persisted with trend analytics, "vs previous session" deltas, and PDF export. Built with Supabase + Gemini.</p>
-        <div class="card-footer">
-          <span class="tech">TypeScript · React · Supabase · Google Gemini · TanStack</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/vibecoach-ai-mentor" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">AI FinTech</span>
-        </div>
-        <h3>Momo SmartMoney AI 💰</h3>
-        <div class="claim">Smart money management, powered by AI.</div>
-        <p>An AI-powered personal finance assistant that goes beyond budgeting tools — it analyses spending patterns, surfaces savings opportunities, and provides intelligent recommendations on money management. Built in Python with a focus on actionable financial guidance rather than passive data display.</p>
-        <div class="card-footer">
-          <span class="tech">Python · LLM Integration · Finance</span>
+          <span class="tech">React · FastAPI · PostgreSQL · Gemini 2.0 Flash</span>
           <a class="gh" href="https://github.com/NeoPhukubye/Momo-SmartMoney-AI" target="_blank" rel="noopener">GitHub →</a>
         </div>
       </div>
 
       <div class="card">
         <div class="tags">
-          <span class="tag pink">AI Fact-Checking</span>
+          <span class="tag">Clean Architecture</span>
+          <span class="tag">Azure · RBAC</span>
         </div>
-        <h3>TruthLens AI 🔍</h3>
-        <div class="claim">AI-powered misinformation detection at scale.</div>
-        <p>A TypeScript platform that detects misinformation and performs automated fact-checking. TruthLens analyses content credibility, cross-references claims against verified sources, and surfaces confidence scores — built to address the growing challenge of distinguishing reliable information from manipulated content.</p>
+        <h3>Enterprise Full-Stack API</h3>
+        <div class="claim">Clean Architecture backend with RBAC</div>
+        <p>Clean Architecture backend featuring RBAC, EF Core migrations, and automated testing, deployed on Azure.</p>
         <div class="card-footer">
-          <span class="tech">TypeScript · LLM · NLP · Fact Verification</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/TruthLens-AI" target="_blank" rel="noopener">GitHub →</a>
+          <span class="tech">C# · .NET · ASP.NET Core · Azure</span>
+          <a class="gh" href="#" target="_blank" rel="noopener">GitHub →</a>
         </div>
       </div>
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">AI Assistant</span>
-        </div>
-        <h3>MaliMind AI 🌍</h3>
-        <div class="claim">Intelligent assistant with conversational depth.</div>
-        <p>An AI-powered intelligent assistant built to provide meaningful, context-aware responses. MaliMind focuses on natural language understanding and dynamic conversation management, built in JavaScript with an emphasis on practical, everyday usability.</p>
-        <div class="card-footer">
-          <span class="tech">JavaScript · LLM Integration · Conversational AI</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/MaliMind-AI" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- ── Infrastructure & DevOps ── -->
-    <div class="category-label">✦ <span>Infrastructure & DevOps</span></div>
-    <div class="cards">
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag lavender">Agentic DevOps</span>
-          <span class="tag">Multi-Cloud</span>
-        </div>
-        <h3>ForgePipeline AI 🚀</h3>
-        <div class="claim">Tell it what to deploy — it figures out the rest.</div>
-        <p>An agentic cloud platform that automates Docker containerization and deployment. Instead of writing CI/CD scripts, you declare intent: "Deploy my web service to staging on AWS." The Planning Agent breaks it down, the Execution Engine carries it out — smart code analysis, Dockerfile generation, multi-cloud deployment (AWS ECS, GCP Cloud Run, Azure, K8s), and automatic rollback on failure. Web dashboard included.</p>
-        <div class="card-footer">
-          <span class="tech">Python · FastAPI · React · Docker · AWS · GitHub Actions</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/ForgePipeline-AI" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag lavender">Enterprise Platform</span>
-          <span class="tag">Snowflake</span>
-        </div>
-        <h3>PAAS Command Center 🏢</h3>
-        <div class="claim">AI-native enterprise command center for DevOps + data.</div>
-        <p>An AI-native enterprise command center that fuses DevOps operations with Snowflake Cortex AI — giving teams a unified dashboard to manage infrastructure deployments alongside data pipeline insights, all through a single intelligent interface. Designed for engineering organisations operating at scale.</p>
-        <div class="card-footer">
-          <span class="tech">Python · Snowflake Cortex · DevOps · Enterprise</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/paas-command-center" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag lavender">QA Automation</span>
-        </div>
-        <h3>Automated E2E & API Test Suite 🧪</h3>
-        <div class="claim">Comprehensive automated testing for SaaS platforms.</div>
-        <p>A full-featured end-to-end and API automated test framework built for production SaaS platforms. Covers UI automation, REST API contract testing, and integration testing — structured to run in CI/CD pipelines and provide reliable regression coverage across complex multi-service architectures.</p>
-        <div class="card-footer">
-          <span class="tech">Python · Selenium / Playwright · pytest · CI/CD</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/Automated-E2E--API-Test-Suite" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- ── Other Projects ── -->
-    <div class="category-label">✦ <span>Other Projects</span></div>
-    <div class="cards">
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag game">GBA Game</span>
-          <span class="tag hackathon">GBA Jam 2026</span>
-        </div>
-        <h3>Gridlock 808 🕹️</h3>
-        <div class="claim">Cyberpunk multiplayer hacking race — on Game Boy Advance.</div>
-        <p>A high-energy multiplayer cyberpunk arcade game built entirely from scratch in raw C++ for the Game Boy Advance's 25th anniversary (GBA Jam 2026). Think Bomberman meets TRON in a neon terminal grid. 2–4 players connect via GBA Game Link Cable (Multi-Pak mode). Zero AI-generated code, art, or audio — deterministic input syncing via GBA serial registers, hardware sprite palettes, and authentic VRAM layouts.</p>
-        <div class="card-footer">
-          <span class="tech">C++ · devkitPro · GBA Hardware · arm-none-eabi-gcc</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/gridlock-808" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag hackathon">AMD Radeon</span>
-          <span class="tag hackathon">Hackathon 2026</span>
-        </div>
-        <h3>Radeon Hackathon 2026 ⚡</h3>
-        <div class="claim">AMD Radeon GPU-accelerated project — July 2026.</div>
-        <p>A hackathon submission for the AMD Radeon Hackathon 2026, built in Python. Leverages AMD Radeon GPU acceleration for high-performance compute workloads — exploring what's possible when AI and GPU-native programming combine in a competitive, time-constrained build sprint.</p>
-        <div class="card-footer">
-          <span class="tech">Python · AMD Radeon · GPU Computing</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/Radeon-hackathon-2026-07" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="tags">
-          <span class="tag">Web App</span>
-          <span class="tag">Business</span>
-        </div>
-        <h3>God's Grace Bakery 🧁</h3>
-        <div class="claim">A full-featured bakery business web application.</div>
-        <p>A web application built for a real bakery business — covering product listings, ordering, and customer-facing functionality. Built in JavaScript with a focus on clean UX, mobile responsiveness, and practical utility for a small business operating in the community.</p>
-        <div class="card-footer">
-          <span class="tech">JavaScript · HTML5 · CSS3 · Web</span>
-          <a class="gh" href="https://github.com/NeoPhukubye/god-s-grace-bakery" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
 
-<div class="divider"></div>
-
-<!-- ═══════════════ SKILLS ═══════════════ -->
-<section id="skills" class="skills-section">
+<section id="stack" class="skills-section">
   <div class="wrap">
     <div class="section-header">
-      <div class="kicker">Tech Stack</div>
-      <h2>What I build <span class="h2-accent">with</span> ✦</h2>
+      <div class="kicker">Core Stack</div>
+      <h2>Technologies</h2>
     </div>
     <div class="skills-grid">
       <div class="skill-group">
-        <h3>Backend &amp; AI Engineering</h3>
+        <h3>Backend & APIs</h3>
         <div class="chip-row">
+          <span class="chip">C# / .NET</span>
+          <span class="chip">ASP.NET Core</span>
           <span class="chip">Python</span>
           <span class="chip">FastAPI</span>
-          <span class="chip">Multi-Agent Systems</span>
-          <span class="chip">REST APIs</span>
-          <span class="chip">Microservices</span>
-          <span class="chip">Snowflake Cortex Code CLI</span>
-          <span class="chip">Render</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <h3>Cybersecurity &amp; Defense</h3>
-        <div class="chip-row">
-          <span class="chip">Cisco CyberOps (SOC Operations)</span>
-          <span class="chip">Network Traffic Analysis (Wireshark/Packet Tracer)</span>
-          <span class="chip">Digital Forensics</span>
-          <span class="chip">Threat Intelligence</span>
-          <span class="chip">Linux &amp; Windows Security Administration</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <h3>DevOps &amp; Tooling</h3>
-        <div class="chip-row">
-          <span class="chip">Git</span>
-          <span class="chip">GitHub Actions</span>
-          <span class="chip">Docker</span>
-          <span class="chip">CI/CD Pipelines</span>
-        </div>
-      </div>
-    </div>
-      </div>
-      <div class="skill-group">
-        <h3>AI & ML</h3>
-        <div class="chip-row">
-          <span class="chip">Multi-Agent Systems</span>
-          <span class="chip">LLM Integration</span>
-          <span class="chip">Prompt Engineering</span>
-          <span class="chip">Google Gemini</span>
-          <span class="chip">Agent Orchestration</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <h3>Backend</h3>
-        <div class="chip-row">
-          <span class="chip">FastAPI</span>
-          <span class="chip">Node.js</span>
-          <span class="chip">REST APIs</span>
-          <span class="chip">PostgreSQL</span>
-          <span class="chip">Redis</span>
-          <span class="chip">SQLite</span>
+          <span class="chip">Clean Architecture</span>
+          <span class="chip">RBAC</span>
         </div>
       </div>
       <div class="skill-group">
         <h3>Frontend</h3>
         <div class="chip-row">
           <span class="chip">React</span>
-          <span class="chip">Next.js</span>
-          <span class="chip">Tailwind CSS</span>
-          <span class="chip">HTML5</span>
-          <span class="chip">CSS3</span>
-          <span class="chip">Vite</span>
+          <span class="chip">MapLibre GL</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
         </div>
       </div>
       <div class="skill-group">
-        <h3>DevOps & Cloud</h3>
+        <h3>Data & Cloud</h3>
         <div class="chip-row">
-          <span class="chip">Docker</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">PostGIS</span>
+          <span class="chip">Azure</span>
           <span class="chip">GitHub Actions</span>
-          <span class="chip">AWS ECS</span>
-          <span class="chip">Google Cloud Run</span>
-          <span class="chip">Snowflake</span>
-          <span class="chip">Render</span>
         </div>
       </div>
       <div class="skill-group">
-        <h3>Tools</h3>
+        <h3>AI & Security</h3>
         <div class="chip-row">
-          <span class="chip">Git</span>
-          <span class="chip">Linux</span>
-          <span class="chip">Supabase</span>
-          <span class="chip">Maven</span>
-          <span class="chip">pytest</span>
-          <span class="chip">Postman</span>
+          <span class="chip">Gemini</span>
+          <span class="chip">Multi-Agent AI</span>
+          <span class="chip">Deterministic Validation</span>
+          <span class="chip">Least-Privilege Access</span>
+          <span class="chip">Input Validation</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════ CERTIFICATIONS & LEARNING ═══════════════ -->
-<section id="certifications">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="kicker">Certifications &amp; Learning</div>
-      <h2>Certifications &amp; <span class="h2-accent">learning</span> ✦</h2>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">Cisco</span>
-          <span class="tag lavender">In Progress</span>
-        </div>
-        <h3>Cisco Networking Academy: CyberOps Associate</h3>
-        <div class="claim">28-Module Path — Currently In Progress</div>
-        <p>Working through the 28-module CyberOps Associate curriculum, covering key focus areas: SOC Operations, Incident Response, Cryptography, Endpoint Protection, and Network Security Data Analysis.</p>
-      </div>
-      <div class="card">
-        <div class="tags">
-          <span class="tag pink">DataCamp</span>
-          <span class="tag lavender">Scholar</span>
-        </div>
-        <h3>DataCamp — Data Science &amp; AI Scholar</h3>
-        <div class="claim">Data Science &amp; AI Scholarship</div>
-        <p>Recognized as a DataCamp Data Science &amp; AI Scholar, demonstrating commitment to advancing skills in data science and artificial intelligence through hands-on learning and practical projects.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ═══════════════ CONTACT ═══════════════ -->
 <section id="contact" class="contact-section">
   <div class="wrap">
     <div class="contact-box">
-      <div class="kicker" style="justify-content:center; margin-bottom:20px;">Get In Touch</div>
-      <h2>Let's build something <span class="h2-accent">great together</span> 🌸</h2>
-      <p>Open to roles, collaborations, and projects. If you're working on something involving AI systems, backend engineering, or just want to connect — my inbox is open.</p>
-      <a class="email-cta" href="mailto:neophukubye2001@gmail.com">neophukubye2001@gmail.com ✉️</a>
+      <div class="kicker" style="justify-content:center;">Get In Touch</div>
+      <h2>Available for Senior Roles</h2>
+      <p>Open to Full-Stack & AI Systems Engineer positions — remote, global, USD contract or full-time.</p>
+      <a class="email-cta" href="mailto:neophukubye2001@gmail.com">neophukubye2001@gmail.com ✉</a>
+      <div class="location">South Africa · Remote — Global / USD</div>
       <div class="social-links">
-        <a class="social-link" href="https://github.com/NeoPhukubye" target="_blank" rel="noopener">GitHub 🐙</a>
-        <a class="social-link" href="https://www.linkedin.com/in/neo-p-673717337/" target="_blank" rel="noopener">LinkedIn 💼</a>
+        <a class="social-link" href="https://github.com/NeoPhukubye" target="_blank" rel="noopener">GitHub</a>
+        <a class="social-link" href="https://www.linkedin.com/in/neo-p-673717337/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <p>© 2026 <a href="https://github.com/NeoPhukubye">Neo Phukubye</a> · Built with pure HTML, CSS &amp; JS · Based in Midrand, South Africa 🌍</p>
+  <p>© 2026 <a href="https://github.com/NeoPhukubye">Neo Phukubye</a> · Full-Stack & AI Systems Engineer</p>
 </footer>
-
-<!-- ═══════════════ FLOATING PETALS / PARTICLES ═══════════════ -->
-<script>
-(function () {
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce) return;
-
-  var canvas = document.getElementById('petal-canvas');
-  var ctx = canvas.getContext('2d');
-  var hero = canvas.parentElement;
-  var W, H, particles = [];
-  var COLORS = ['rgba(255,0,128,', 'rgba(255,105,180,', 'rgba(255,20,147,', 'rgba(192,132,252,', 'rgba(255,182,193,'];
-
-  function resize() {
-    W = canvas.width = hero.offsetWidth;
-    H = canvas.height = hero.offsetHeight;
-  }
-
-  function spawnParticle() {
-    return {
-      x: Math.random() * W,
-      y: H + 10,
-      r: Math.random() * 3 + 1,
-      vx: (Math.random() - 0.5) * 0.6,
-      vy: -(Math.random() * 0.8 + 0.3),
-      alpha: Math.random() * 0.5 + 0.2,
-      color: COLORS[Math.floor(Math.random() * COLORS.length)],
-      rot: Math.random() * Math.PI * 2,
-      rotSpeed: (Math.random() - 0.5) * 0.03
-    };
-  }
-
-  function init() {
-    particles = [];
-    for (var i = 0; i < 40; i++) {
-      var p = spawnParticle();
-      p.y = Math.random() * H;
-      particles.push(p);
-    }
-  }
-
-  function draw() {
-    ctx.clearRect(0, 0, W, H);
-    for (var i = particles.length - 1; i >= 0; i--) {
-      var p = particles[i];
-      p.x += p.vx;
-      p.y += p.vy;
-      p.rot += p.rotSpeed;
-      if (p.y < -20) {
-        particles.splice(i, 1);
-        particles.push(spawnParticle());
-        continue;
-      }
-      ctx.save();
-      ctx.globalAlpha = p.alpha;
-      ctx.translate(p.x, p.y);
-      ctx.rotate(p.rot);
-      // draw a tiny diamond / petal
-      ctx.fillStyle = p.color + '0.7)';
-      ctx.beginPath();
-      ctx.moveTo(0, -p.r * 2);
-      ctx.lineTo(p.r, 0);
-      ctx.lineTo(0, p.r * 2);
-      ctx.lineTo(-p.r, 0);
-      ctx.closePath();
-      ctx.fill();
-      ctx.restore();
-    }
-    requestAnimationFrame(draw);
-  }
-
-  window.addEventListener('resize', function () { resize(); });
-  resize();
-  init();
-  draw();
-})();
-
-/* ═══════════════ BLOOM INTRO ═══════════════ */
-(function () {
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce) return;
-
-  var canvas = document.getElementById('bloom-canvas');
-  var ctx = canvas.getContext('2d');
-  var overlay = document.getElementById('bloom-overlay');
-  var textEl = document.getElementById('bloom-text');
-  var hintEl = document.getElementById('bloom-hint');
-  var W, H, cx, cy, petals = [], burst = [];
-
-  var PINKS = ['#FF0080', '#FF1493', '#FF69B4', '#FFB6D9', '#c084fc'];
-
-  function resize() {
-    W = canvas.width = window.innerWidth;
-    H = canvas.height = window.innerHeight;
-    cx = W / 2; cy = H / 2;
-  }
-
-  function makePetal(angle, dist, speed, scale) {
-    return {
-      a: angle, d: dist, s: speed, sc: scale,
-      rot: Math.random() * Math.PI * 2,
-      rs: (Math.random() - 0.5) * 0.04,
-      vx: Math.cos(angle) * speed * 0.3,
-      vy: Math.sin(angle) * speed * 0.3 - 0.2,
-      life: 1, color: PINKS[(Math.random() * PINKS.length) | 0]
-    };
-  }
-
-  function drawPetal(x, y, r, rot, alpha) {
-    ctx.save();
-    ctx.globalAlpha = alpha;
-    ctx.translate(x, y);
-    ctx.rotate(rot);
-    var grad = ctx.createRadialGradient(0, 0, 0, 0, 0, r);
-    var c = ctx.createLinearGradient(-r, 0, r, 0);
-    c.addColorStop(0, 'rgba(255,182,219,0)');
-    c.addColorStop(0.4, 'rgba(255,105,180,' + alpha + ')');
-    c.addColorStop(1, 'rgba(255,0,128,' + alpha + ')');
-    ctx.fillStyle = c;
-    ctx.beginPath();
-    ctx.moveTo(0, -r * 0.4);
-    ctx.bezierCurveTo(r * 0.9, -r * 0.9, r * 0.9, r * 0.9, 0, r * 0.4);
-    ctx.bezierCurveTo(-r * 0.9, r * 0.9, -r * 0.9, -r * 0.9, 0, -r * 0.4);
-    ctx.closePath();
-    ctx.fill();
-    ctx.restore();
-  }
-
-  var t0 = null;
-  function frame(ts) {
-    if (!t0) t0 = ts;
-    var t = ts - t0;
-    var ease = function (p) { return p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; };
-
-    ctx.clearRect(0, 0, W, H);
-
-    var phase = t < 1600 ? 'bloom' : 'burst';
-    var p = Math.min(t / 1600, 1);
-    var e = ease(p);
-
-    // core glow
-    var glowR = 10 + 120 * e;
-    var g = ctx.createRadialGradient(cx, cy, 0, cx, cy, glowR);
-    g.addColorStop(0, 'rgba(255,105,180,' + (0.5 * e) + ')');
-    g.addColorStop(1, 'rgba(255,0,128,0)');
-    ctx.fillStyle = g;
-    ctx.fillRect(0, 0, W, H);
-
-    // unfurling petals (bloom phase)
-    if (phase === 'burst') {
-      var N = 16;
-      for (var i = 0; i < N; i++) {
-        var ang = (i / N) * Math.PI * 2;
-        var dist = 18 * e;
-        var px = cx + Math.cos(ang) * dist;
-        var py = cy + Math.sin(ang) * dist;
-        var r = (22 + 14 * e);
-        drawPetal(px, py, r, ang + Math.PI / 2, 0.55 * e);
-      }
-    }
-
-    // burst petals scatter outward
-    if (t > 1500 && burst.length < 40) {
-      for (var k = 0; k < 4; k++) {
-        var a2 = Math.random() * Math.PI * 2;
-        var sp = 1.5 + Math.random() * 3.5;
-        burst.push(makePetal(a2, 0, sp, 1));
-      }
-    }
-    for (var j = burst.length - 1; j >= 0; j--) {
-      var b = burst[j];
-      b.a += b.rs;
-      b.d += b.s;
-      b.life -= 0.012;
-      if (b.life <= 0) { burst.splice(j, 1); continue; }
-      var bx = cx + Math.cos(b.a) * b.d;
-      var by = cy + Math.sin(b.a) * b.d;
-      drawPetal(bx, by, 16 * b.sc * b.life, b.a, b.life * 0.7);
-    }
-
-    // text + hint fade in
-    if (t > 700) {
-      var te = ease(Math.min((t - 700) / 400, 1));
-      textEl.style.opacity = te;
-      if (t > 1900) {
-        hintEl.style.opacity = ease(Math.min((t - 1900) / 400, 1));
-      }
-    }
-
-    if (t < 3600) {
-      requestAnimationFrame(frame);
-    } else {
-      overlay.classList.add('fade');
-      setTimeout(function () { overlay.style.display = 'none'; }, 1400);
-    }
-  }
-
-  overlay.addEventListener('click', function () {
-    overlay.classList.add('fade');
-    setTimeout(function () { overlay.style.display = 'none'; }, 1400);
-  });
-
-  window.addEventListener('resize', resize);
-  resize();
-  requestAnimationFrame(frame);
-})();
-</script>
-
-<!-- ═══════════════ LIVE GITHUB STREAK ═══════════════ -->
-<script>
-(function () {
-  var img = document.getElementById('streak-img');
-  var base = 'https://github-readme-streak-stats.herokuapp.com/?user=NeoPhukubye&theme=radical&hide_border=true&background=0D1117&ring=FF0080&fire=FF0080&currStreakLabel=FF69B4&sideLabels=FF69B4&dates=FF1493&stroke=FF0080&timezone=Africa/Johannesburg';
-
-  function load() {
-    // cache-buster forces the endpoint to re-render current streak
-    img.src = base + '&v=' + Date.now();
-  }
-
-  load();
-  // refresh every minute so the streak updates in real time
-  setInterval(load, 60000);
-})();
-</script>
 
 </body>
 </html>
