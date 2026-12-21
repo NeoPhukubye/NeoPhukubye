@@ -77,7 +77,7 @@ Currently a **Junior Software Developer at Genghis Technology** (since 9 Novembe
 | [**TruthLens AI**](https://github.com/NeoPhukubye/TruthLens-AI) | AI-powered misinformation detection and fact-checking platform with confidence scoring | TypeScript |
 | [**MaliMind AI**](https://github.com/NeoPhukubye/MaliMind-AI) | AI financial coach for Africa — budgeting, stokvel savings, scam detection and health scoring | JavaScript |
 | [**FinPilot AI**](https://github.com/NeoPhukubye/FinPilot-AI) | AI financial copilot for small businesses (Pinch Hackathon — The Founders Union) | TypeScript |
-| [**Momo SmartMoney AI**](https://github.com/NeoPhukubye/Momo-SmartMoney-AI) | Fintech AI coach with scam shield, on web and USSD. Winner: Most Innovative Person, MTN Group Fintech Hackathon 2026 | Python |
+| [**Momo SmartMoney AI**](https://github.com/NeoPhukubye/Momo-SmartMoney-AI) | Fintech AI coach with scam shield, on web and USSD. Most Innovative Award, MTN Group Fintech Hackathon 2026 | Python |
 | [**FlowStateAssist**](https://github.com/NeoPhukubye/FlowStateAssist) | AI executive dysfunction decomposer & micro-step pacer for ADHD/TBI/chronic fatigue | Python |
 
 ### ✨ Infrastructure, DevOps & Data
@@ -128,7 +128,7 @@ Currently a **Junior Software Developer at Genghis Technology** (since 9 Novembe
 - ✅ Completed FlyRank AI Remote Backend AI Engineering Internship
 - 🤖 Shipping production multi-agent systems (ForgeMind OS, PulsePM AI)
 - 🔐 Deepening SOC & security operations work (Cisco CyberOps Associate — in progress)
-- 🏆 Hackathon builder (MTN Fintech winner, AMD Developer, Geekulcha, Mukuru, Pinch)
+- 🏆 Hackathon builder (MTN Fintech Most Innovative Award, AMD Developer, Geekulcha, Mukuru, Pinch)
 - ☁️ Scaling DevOps and cloud-native deployment pipelines
 - 🌐 Contributing to open source and open to collaborations
 
